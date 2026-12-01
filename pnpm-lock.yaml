@@ -113,8 +113,8 @@ importers:
         specifier: 1.9.0
         version: 1.9.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@qino/cms':
-        specifier: 0.24.0
-        version: 0.24.0(@types/node@26.6.6)
+        specifier: 0.25.0
+        version: 0.25.0(@types/node@26.6.6)
       camelcase-keys:
         specifier: 10.0.3
         version: 10.0.3
@@ -629,8 +629,8 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@qino/cms@0.24.0':
-    resolution: {integrity: sha512-5KmEYvVr9zuirQssdGCgwSWz/ltRhNlPTBK+qsRDTxVSzG8qbIVlT2EGKmIV4NBNdjwitmK95HMWVhTa75FEAg==}
+  '@qino/cms@0.25.0':
+    resolution: {integrity: sha512-aHxRETRDZ+W8qI93B7gPgIBCSre+bykYGbYGPEPMOBrctccc/Ax21BsUlnvau4JG5bKPjGyEK9gNSI5XO5PlpQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2526,7 +2526,7 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
-  '@qino/cms@0.24.0(@types/node@26.6.6)':
+  '@qino/cms@0.25.0(@types/node@26.6.6)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       consola: 3.4.2
